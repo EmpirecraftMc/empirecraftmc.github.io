@@ -84,7 +84,9 @@ body {
     background-color: #080808;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: whitesmoke;
-    
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
 }
 
 #about {
@@ -271,7 +273,7 @@ footer {
 
 
 /*  -----------------------------------------------  */
-/*  -------------- Banned Mods Styles -------------  */
+/*  ---------------- Rules Styles -----------------  */
 /*  -----------------------------------------------  */
 
 .arrow-svg {
@@ -284,7 +286,7 @@ footer {
 }
 
 .list {
-    list-style-position: inside;
+    list-style-position: outside;
     text-align: left;
 }
 
@@ -293,5 +295,6 @@ footer {
 }
 
 .ul-wrap {
-    margin: 20px;
+    margin: 20px auto;
+    width: min(90%, 700px)
 }
